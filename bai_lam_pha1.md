@@ -3,7 +3,7 @@
 - **Mã đề:** 02
 - **Họ tên:** Nguyễn Thị Thu Hiền
 - **Lớp:** KCM_KS25_CNTT7
-- **Link repository:**
+- **Link repository:** https://github.com/IT301A-KS25/HCM_KS25_CNTT7_CTDL_GT_H01.git
 - **Hệ điều hành (Windows/macOS):** Win 11
 - **Phiên bản Python (gõ `python --version`):** Python 3.14.5
 
